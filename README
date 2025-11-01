@@ -1,0 +1,24 @@
+# 🐍 Python Projects by Marium
+
+Welcome to my collection of fun and beginner-friendly Python projects!  
+Each one helped me sharpen my coding logic, problem-solving, and Python basics.  
+
+---
+
+## 🎮 Projects Included
+
+| Project | Description |
+|----------|--------------|
+| 🧮 **simplecalculator.py** | A basic calculator for quick math operations |
+| 🎯 **num_guessgame.py** | Try to guess the secret number — logic + randomness! |
+| ✂️ **rock_paper_scissor_game.py** | Classic hand game vs the computer |
+| 😄 **mood.py** | Simple program that reacts to your mood |
+| ❌⭕ **tic_tac_toe_game.py** | Two-player console Tic Tac Toe game |
+
+---
+
+## ⚙️ How to Run
+
+1. Clone this repo  
+   ```bash
+   git clone https://github.com/marium-ai/python_projects.git
